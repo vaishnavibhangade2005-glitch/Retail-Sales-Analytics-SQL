@@ -1,0 +1,31 @@
+Product_ID,Product_Name,Category,Price
+P001,Wireless Mouse,Electronics,599
+P002,Keyboard,Electronics,899
+P003,USB Cable,Electronics,199
+P004,Headphones,Electronics,1499
+P005,Power Bank,Electronics,1299
+P006,Notebook,Stationery,80
+P007,Pen Pack,Stationery,120
+P008,Office File,Stationery,60
+P009,Desk Organizer,Stationery,350
+P010,Water Bottle,Home,299
+P011,Coffee Mug,Home,199
+P012,Bedsheet,Home,999
+P013,Storage Box,Home,450
+P014,T-Shirt,Fashion,499
+P015,Jeans,Fashion,1199
+P016,Backpack,Fashion,899
+P017,Sports Shoes,Fashion,1799
+P018,Face Wash,Personal Care,249
+P019,Shampoo,Personal Care,299
+P020,Hand Cream,Personal Care,179
+P021,Rice 5kg,Grocery,350
+P022,Cooking Oil 1L,Grocery,160
+P023,Tea 500g,Grocery,240
+P024,Sugar 1kg,Grocery,55
+P025,LED Bulb,Electronics,150
+P026,Phone Stand,Electronics,249
+P027,Wall Clock,Home,599
+P028,Cushion Cover,Home,249
+P029,Sunglasses,Fashion,699
+P030,Lunch Box,Home,399
